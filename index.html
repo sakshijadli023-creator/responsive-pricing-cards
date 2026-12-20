@@ -1,84 +1,178 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My To-Do List</title>
+
+    <title>Responsive Pricing Cards</title>
+
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-    <div class="container">
+    <section class="pricing-section">
 
-        <header>
-            <h1>My Tasks</h1>
-            <p>Organize your day, one task at a time.</p>
-        </header>
+        <!-- Heading -->
+        <div class="section-header">
 
-        <div class="todo-box">
+            <h1>Choose Your Perfect Plan</h1>
 
-            <form id="todo-form">
-                <input
-                    type="text"
-                    id="task-input"
-                    placeholder="What needs to be done?"
-                    autocomplete="off"
-                >
-
-                <button type="submit" id="add-btn">
-                    + Add Task
-                </button>
-            </form>
-
-            <div class="task-info">
-    <h3>Your Tasks</h3>
-
-    <div class="task-stats">
-        <span id="task-count">Total: 0</span>
-        <span id="completed-count">Completed: 0</span>
-        <span id="pending-count">Pending: 0</span>
-    </div>
-</div>
-<div class="progress-section">
-    <div class="progress-info">
-        <span>Task Progress</span>
-        <span id="progress-text">0%</span>
-    </div>
-
-    <div class="progress-bar">
-        <div id="progress-fill"></div>
-    </div>
-</div>
-
-            <div class="filters">
-                <button class="filter active" data-filter="all">
-                    All
-                </button>
-
-                <button class="filter" data-filter="active">
-                    Active
-                </button>
-
-                <button class="filter" data-filter="completed">
-                    Completed
-                </button>
-            </div>
-
-            <ul id="task-list"></ul>
-
-            <p id="empty-message">
-                No tasks yet. Add your first task!
+            <p>
+                Simple pricing plans designed to help you grow.
+                Choose the plan that works best for you.
             </p>
 
         </div>
 
-        <footer>
-            Your tasks are saved automatically.
-        </footer>
 
-    </div>
+        <!-- Billing Toggle -->
+        <div class="billing-toggle">
+
+            <button type="button" class="toggle-btn active"
+                data-billing="monthly" aria-pressed="true">
+                Monthly
+            </button>
+
+            <button type="button" class="toggle-btn"
+                data-billing="yearly" aria-pressed="false">
+                Yearly
+            </button>
+
+            <span class="save-text">Save More!</span>
+
+        </div>
+
+
+        <!-- Pricing Cards -->
+        <div class="pricing-container">
+
+
+            <!-- Starter Plan -->
+            <div class="pricing-card">
+
+                <h2>Starter</h2>
+
+                <p class="plan-description">
+                    Perfect for individuals getting started.
+                </p>
+
+                <div class="price"
+                    data-monthly="12"
+                    data-yearly="10">
+
+                    <span class="currency">$</span>
+                    <span class="amount">12</span>
+                    <span class="period">/month</span>
+
+                </div>
+
+                <p class="billing-info">Billed monthly</p>
+
+                <button class="choose-btn" type="button">
+                    Choose Plan
+                </button>
+
+                <h3>What's Included:</h3>
+
+                <ul>
+                    <li>5 Projects</li>
+                    <li>Basic Analytics</li>
+                    <li>10 GB Storage</li>
+                    <li>Email Support</li>
+                </ul>
+
+            </div>
+
+
+            <!-- Professional Plan -->
+            <div class="pricing-card popular">
+
+                <span class="badge">Popular</span>
+
+                <h2>Professional</h2>
+
+                <p class="plan-description">
+                    Great for growing teams and businesses.
+                </p>
+
+                <div class="price"
+                    data-monthly="24"
+                    data-yearly="19">
+
+                    <span class="currency">$</span>
+                    <span class="amount">24</span>
+                    <span class="period">/month</span>
+
+                </div>
+
+                <p class="billing-info">Billed monthly</p>
+
+                <button class="choose-btn" type="button">
+                    Choose Plan
+                </button>
+
+                <h3>What's Included:</h3>
+
+                <ul>
+                    <li>Unlimited Projects</li>
+                    <li>Advanced Analytics</li>
+                    <li>50 GB Storage</li>
+                    <li>Priority Support</li>
+                    <li>Team Collaboration</li>
+                </ul>
+
+            </div>
+
+
+            <!-- Business Plan -->
+            <div class="pricing-card best-value">
+
+                <span class="badge">Best Value</span>
+
+                <h2>Business</h2>
+
+                <p class="plan-description">
+                    Everything you need for your business.
+                </p>
+
+                <div class="price"
+                    data-monthly="49"
+                    data-yearly="39">
+
+                    <span class="currency">$</span>
+                    <span class="amount">49</span>
+                    <span class="period">/month</span>
+
+                </div>
+
+                <p class="billing-info">Billed monthly</p>
+
+                <button class="choose-btn" type="button">
+                    Choose Plan
+                </button>
+
+                <h3>What's Included:</h3>
+
+                <ul>
+                    <li>Unlimited Projects</li>
+                    <li>Premium Analytics</li>
+                    <li>100 GB Storage</li>
+                    <li>24/7 Support</li>
+                    <li>Advanced Security</li>
+                </ul>
+
+            </div>
+
+
+        </div>
+
+    </section>
+
 
     <script src="script.js"></script>
 
 </body>
+
 </html>
